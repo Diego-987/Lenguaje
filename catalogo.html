@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catálogo | PixelPlay</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="cabecera">
+      <div class="contenedor fila">
+        <a class="logo" href="index.html">🎮 PixelPlay</a>
+        <form class="buscador" action="catalogo.html" role="search">
+          <input type="search" name="q" placeholder="Buscar juegos" aria-label="Buscar juegos" />
+          <button type="submit">Buscar</button>
+        </form>
+        <nav>
+          <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+          </ul>
+        </nav>
+        <a id="carrito" href="carrito.html">🛒 Carrito: <span id="contador">2</span></a>
+      </div>
+    </header>
+
+    <main class="contenedor">
+      <h1>Catálogo</h1>
+      <div class="catalogo">
+        <aside class="filtros">
+          <form>
+            <fieldset>
+              <legend>Plataforma</legend>
+              <label><input type="checkbox" name="plataforma" value="pc" /> PC</label>
+              <label
+                ><input type="checkbox" name="plataforma" value="playstation" /> PlayStation</label
+              >
+              <label><input type="checkbox" name="plataforma" value="xbox" /> Xbox</label>
+              <label><input type="checkbox" name="plataforma" value="switch" /> Switch</label>
+            </fieldset>
+            <fieldset>
+              <legend>Precio máximo</legend>
+              <input
+                type="range"
+                name="precio"
+                min="5"
+                max="80"
+                step="5"
+                value="80"
+                aria-label="Precio máximo"
+              />
+            </fieldset>
+            <fieldset>
+              <legend>Ordenar por</legend>
+              <select name="orden" aria-label="Ordenar por">
+                <option value="relevancia">Relevancia</option>
+                <option value="precio-asc">Precio: menor a mayor</option>
+                <option value="precio-desc">Precio: mayor a menor</option>
+              </select>
+            </fieldset>
+            <button class="boton boton-comprar" type="submit">Aplicar filtros</button>
+          </form>
+        </aside>
+
+        <div class="rejilla">
+          <article class="tarjeta" data-id="1" data-precio="35.99" data-plataforma="pc">
+            <div
+              class="portada"
+              role="img"
+              aria-label="Portada de Elden Ring"
+              style="--img: url('img/elden-ring.jpg')"
+            >
+              <span class="descuento">-40%</span>
+            </div>
+            <div class="info">
+              <p class="plataforma">PC</p>
+              <h3 class="titulo"><a href="juego.html">Elden Ring</a></h3>
+              <p class="precio"><s>59,99 €</s> <strong>35,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+          </article>
+          <article class="tarjeta" data-id="2" data-precio="29.99" data-plataforma="pc">
+            <div
+              class="portada"
+              role="img"
+              aria-label="Portada de Cyberpunk 2077"
+              style="--img: url('img/cyberpunk-2077.jpg')"
+            >
+              <span class="descuento">-50%</span>
+            </div>
+            <div class="info">
+              <p class="plataforma">PC</p>
+              <h3 class="titulo"><a href="juego.html">Cyberpunk 2077</a></h3>
+              <p class="precio"><s>59,99 €</s> <strong>29,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+          </article>
+          <article class="tarjeta" data-id="3" data-precio="23.99" data-plataforma="pc">
+            <div
+              class="portada"
+              role="img"
+              aria-label="Portada de Red Dead Redemption 2"
+              style="--img: url('img/red-dead-redemption-2.jpg')"
+            >
+              <span class="descuento">-60%</span>
+            </div>
+            <div class="info">
+              <p class="plataforma">PC</p>
+              <h3 class="titulo"><a href="juego.html">Red Dead Redemption 2</a></h3>
+              <p class="precio"><s>59,99 €</s> <strong>23,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+          </article>
+          <article class="tarjeta" data-id="4" data-precio="17.49" data-plataforma="switch">
+            <div
+              class="portada"
+              role="img"
+              aria-label="Portada de Hades"
+              style="--img: url('img/hades.jpg')"
+            >
+              <span class="descuento">-30%</span>
+            </div>
+            <div class="info">
+              <p class="plataforma">Switch</p>
+              <h3 class="titulo"><a href="juego.html">Hades</a></h3>
+              <p class="precio"><s>24,99 €</s> <strong>17,49 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+          </article>
+          <article class="tarjeta" data-id="5" data-precio="59.99" data-plataforma="playstation">
+            <div
+              class="portada"
+              role="img"
+              aria-label="Portada de God of War Ragnarök"
+              style="--img: url('img/god-of-war-ragnarok.jpg')"
+            >
+              <span class="descuento">-25%</span>
+            </div>
+            <div class="info">
+              <p class="plataforma">PlayStation</p>
+              <h3 class="titulo"><a href="juego.html">God of War Ragnarök</a></h3>
+              <p class="precio"><s>79,99 €</s> <strong>59,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+          </article>
+          <article class="tarjeta" data-id="6" data-precio="69.99" data-plataforma="switch">
+            <div
+              class="portada"
+              role="img"
+              aria-label="Portada de The Legend of Zelda: Tears of the Kingdom"
+              style="--img: url('img/zelda-totk.jpg')"
+            ></div>
+            <div class="info">
+              <p class="plataforma">Switch</p>
+              <h3 class="titulo">
+                <a href="juego.html">The Legend of Zelda: Tears of the Kingdom</a>
+              </h3>
+              <p class="precio"><strong>69,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+          </article>
+          <article class="tarjeta" data-id="7" data-precio="29.99" data-plataforma="xbox">
+            <div
+              class="portada"
+              role="img"
+              aria-label="Portada de Forza Horizon 5"
+              style="--img: url('img/forza-horizon-5.jpg')"
+            >
+              <span class="descuento">-50%</span>
+            </div>
+            <div class="info">
+              <p class="plataforma">Xbox</p>
+              <h3 class="titulo"><a href="juego.html">Forza Horizon 5</a></h3>
+              <p class="precio"><s>59,99 €</s> <strong>29,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+          </article>
+          <article class="tarjeta" data-id="8" data-precio="7.49" data-plataforma="pc">
+            <div
+              class="portada"
+              role="img"
+              aria-label="Portada de Hollow Knight"
+              style="--img: url('img/hollow-knight.jpg')"
+            >
+              <span class="descuento">-50%</span>
+            </div>
+            <div class="info">
+              <p class="plataforma">PC</p>
+              <h3 class="titulo"><a href="juego.html">Hollow Knight</a></h3>
+              <p class="precio"><s>14,99 €</s> <strong>7,49 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="contenedor pie">
+        <div>
+          <h4>PixelPlay</h4>
+          <p>Proyecto de aula</p>
+        </div>
+        <div>
+          <h4>Tienda</h4>
+          <ul>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="carrito.html">Carrito</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

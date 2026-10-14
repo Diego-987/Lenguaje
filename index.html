@@ -10,16 +10,143 @@
     <header class="cabecera">
       <div class="contenedor fila">
         <a class="logo" href="#inicio">🎮PixelPlay</a>
+        <form class="buscador" action="catalogo.html" role="search">
+          <input type="search" name="q" placeholder="Buscar juegos" aria-label="Buscar juegos" />
+          <button type="submit">🔍</button>
+        </form>
         <nav>
           <ul class="menu">
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#juegos!">Juegos</a></li>
+            <li><a href="index.html" aria-current="page">Inicio</a></li>
+            <li><a href="catalogo.html">Plataformas</a></li>
           </ul>
         </nav>
         <div id="carrito">🛒Carrito: <span id="contador">0</span></div>
       </div>
     </header>
-    <main></main>
-    <footer><p>Proyecto de aula</p></footer>
+    <main>
+      <section class="hero">
+        <div class="contenedor">
+          <h1>Tus próximosjuegos, al mejor precio</h1>
+          <p>Clave digitales para PC, PlayStation, Xbox y Switch. Entrega inmediata.</p>
+          <a class="boton" href="catalogo.html">Ver catálogo</a>
+        </div>
+      </section>
+      <section class="contenedor">
+        <h2>Compra por plataforma</h2>
+        <div class="plataformas">
+          <a class="plataforma-caja" href="catalogo.html" data-plataforma="pc">PC</a>
+          <a class="plataforma-caja" href="catalogo.html" data-plataforma="playstation"
+            >PlayStation</a
+          >
+          <a class="plataforma-caja" href="catalogo.html" data-plataforma="xbox">Xbox</a>
+          <a class="plataforma-caja" href="catalogo.html" data-plataforma="switch">Switch</a>
+        </div>
+      </section>
+      <section class="contenedor">
+        <h2>Ofertas destacadas</h2>
+        <div class="rejilla">
+          <article class="tarjeta" data-id="1" data-precio="35.99" data-plataforma="pc">
+            <div
+              class="portada"
+              role="img"
+              aria-label="Portada de Elden Ring"
+              style="--img: url('img/elden-ring.jpg')"
+            >
+              <span class="descuento">-40%</span>
+            </div>
+            <div class="info">
+              <p class="plataforma">PC</p>
+              <h3 class="titulo"><a href="juego.html">Elden Ring</a></h3>
+              <p class="precio"><s>59,99 €</s> <strong>35,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+          </article>
+
+          <article class="tarjeta" data-id="2" data-precio="29.99" data-plataforma="pc">
+            <div
+              class="portada"
+              role="img"
+              aria-label="Portada de Cyberpunk 2077"
+              style="--img: url('img/cyberpunk-2077.jpg')"
+            >
+              <span class="descuento">-50%</span>
+            </div>
+            <div class="info">
+              <p class="plataforma">PC</p>
+              <h3 class="titulo"><a href="juego.html">Cyberpunk 2077</a></h3>
+              <p class="precio"><s>59,99 €</s> <strong>29,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+          </article>
+
+          <article class="tarjeta" data-id="3" data-precio="23.99" data-plataforma="pc">
+            <div
+              class="portada"
+              role="img"
+              aria-label="Portada de Red Dead Redemption 2"
+              style="--img: url('img/red-dead-redemption-2.jpg')"
+            >
+              <span class="descuento">-60%</span>
+            </div>
+            <div class="info">
+              <p class="plataforma">PC</p>
+              <h3 class="titulo"><a href="juego.html">Red Dead Redemption 2</a></h3>
+              <p class="precio"><s>59,99 €</s> <strong>23,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+          </article>
+
+          <article class="tarjeta" data-id="4" data-precio="17.49" data-plataforma="switch">
+            <div
+              class="portada"
+              role="img"
+              aria-label="Portada de Hades"
+              style="--img: url('img/hades.jpg')"
+            >
+              <span class="descuento">-30%</span>
+            </div>
+            <div class="info">
+              <p class="plataforma">Switch</p>
+              <h3 class="titulo"><a href="juego.html">Hades</a></h3>
+              <p class="precio"><s>24,99 €</s> <strong>17,49 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contenedor">
+        <h2>Por qué comprar con nosotros</h2>
+        <div class="ventajas">
+          <div class="ventaja">
+            <h3>Entrega inmediata</h3>
+            <p>Recibes la clave por correo en cuanto se confirma el pago.</p>
+          </div>
+          <div class="ventaja">
+            <h3>Pago seguro</h3>
+            <p>Tarjeta, PayPal y otros métodos protegidos.</p>
+          </div>
+          <div class="ventaja">
+            <h3>Soporte en español</h3>
+            <p>Te ayudamos si tienes algún problema con tu clave.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="contenedor pie">
+        <div>
+          <h4>PixelPlay</h4>
+          <p>Proyecto de aula</p>
+        </div>
+        <div>
+          <h4>Tienda</h4>
+          <ul>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="carrito.html">Carrito</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
