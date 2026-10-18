@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi cuenta | PixelPlay</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="cabecera">
+      <div class="contenedor fila">
+        <a class="logo" href="index.html">🎮 PixelPlay</a>
+        <form class="buscador" action="catalogo.html" role="search">
+          <input type="search" name="q" placeholder="Buscar juegos" aria-label="Buscar juegos" />
+          <button type="submit">Buscar</button>
+        </form>
+        <nav>
+          <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="login.html" aria-current="page">Entrar</a></li>
+          </ul>
+        </nav>
+        <a id="carrito" href="carrito.html">🛒 Carrito: <span id="contador">0</span></a>
+      </div>
+    </header>
+
+    <main class="contenedor">
+      <h1>Mi cuenta</h1>
+      <div class="auth">
+        <form class="formulario" action="#">
+          <h2>Entrar</h2>
+          <label>Correo<input type="email" name="email" required /></label>
+          <label>Contraseña<input type="password" name="password" required /></label>
+          <button class="boton boton-comprar" type="submit">Entrar</button>
+        </form>
+        <form class="formulario" action="#">
+          <h2>Crear cuenta</h2>
+          <label>Nombre<input type="text" name="nombre" required /></label>
+          <label>Correo<input type="email" name="email" required /></label>
+          <label
+            >Contraseña (mínimo 8 caracteres)<input
+              type="password"
+              name="password"
+              minlength="8"
+              required
+          /></label>
+          <label
+            ><input type="checkbox" name="terminos" required /> Acepto los términos de uso</label
+          >
+          <button class="boton boton-comprar" type="submit">Crear cuenta</button>
+        </form>
+      </div>
+    </main>
+    <footer>
+      <div class="contenedor pie">
+        <div>
+          <h4>PixelPlay</h4>
+          <p>Proyecto de aula</p>
+        </div>
+        <div>
+          <h4>Tienda</h4>
+          <ul>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="carrito.html">Carrito</a></li>
+            <li><a href="login.html">Mi cuenta</a></li>
+          </ul>
+        </div>
+        <form class="newsletter" action="#">
+          <h4>Recibe ofertas</h4>
+          <div class="buscador">
+            <input
+              type="email"
+              name="email"
+              placeholder="Tu correo"
+              aria-label="Tu correo"
+              required
+            /><button type="submit">Suscribirme</button>
+          </div>
+        </form>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Elden Ring | PixelPlay</title>
+    <title>Detalle del juego | PixelPlay</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -18,53 +18,288 @@
           <ul class="menu">
             <li><a href="index.html">Inicio</a></li>
             <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="login.html">Entrar</a></li>
           </ul>
         </nav>
-        <a id="carrito" href="carrito.html">🛒 Carrito: <span id="contador">2</span></a>
+        <a id="carrito" href="carrito.html">🛒 Carrito: <span id="contador">0</span></a>
       </div>
     </header>
 
     <main class="contenedor">
-      <section class="detalle" data-id="1" data-precio="35.99">
-        <div
-          class="portada"
-          role="img"
-          aria-label="Portada de Elden Ring"
-          style="--img: url('img/elden-ring.jpg')"
-        >
-          <span class="descuento">-40%</span>
-        </div>
-
-        <div>
-          <p class="plataforma">PC · Clave digital</p>
-          <h1>Elden Ring</h1>
-          <p>
-            Un RPG de acción de mundo abierto ambientado en las Tierras Intermedias. Explora,
-            combate contra enemigos y jefes enormes y construye tu personaje a tu manera.
-          </p>
-
-          <div class="caja-compra">
-            <p class="precio"><s>59,99 €</s> <strong>35,99 €</strong></p>
-            <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+      <nav class="migas" aria-label="Ruta">
+        <a href="index.html">Inicio</a> / <a href="catalogo.html">Catálogo</a> / Juego
+      </nav>
+      <article class="ficha" id="elden-ring" data-id="1" data-precio="35.99">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Portada de Elden Ring"
+            style="--img: url('img/elden-ring.jpg')"
+          >
+            <span class="descuento">-40%</span>
           </div>
-
-          <h2>Información</h2>
-          <dl class="datos">
-            <dt>Desarrollador</dt>
-            <dd>FromSoftware</dd>
-            <dt>Distribuidor</dt>
-            <dd>Bandai Namco</dd>
-            <dt>Género</dt>
-            <dd>RPG de acción</dd>
-            <dt>Lanzamiento</dt>
-            <dd>25 de febrero de 2022</dd>
-            <dt>Idioma</dt>
-            <dd>Español</dd>
-          </dl>
+          <div>
+            <p class="plataforma">PC · Clave digital</p>
+            <h1>Elden Ring</h1>
+            <p>
+              Un RPG de acción de mundo abierto ambientado en las Tierras Intermedias. Explora,
+              derrota a jefes enormes y crea tu personaje a tu manera.
+            </p>
+            <div class="caja-compra">
+              <p class="precio"><s>59,99 €</s> <strong>35,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+            <dl class="datos">
+              <dt>Desarrollador</dt>
+              <dd>FromSoftware</dd>
+              <dt>Distribuidor</dt>
+              <dd>Bandai Namco</dd>
+              <dt>Género</dt>
+              <dd>RPG de acción</dd>
+              <dt>Lanzamiento</dt>
+              <dd>25 de febrero de 2022</dd>
+            </dl>
+          </div>
         </div>
-      </section>
+      </article>
+      <article class="ficha" id="cyberpunk-2077" data-id="2" data-precio="29.99">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Portada de Cyberpunk 2077"
+            style="--img: url('img/cyberpunk-2077.jpg')"
+          >
+            <span class="descuento">-50%</span>
+          </div>
+          <div>
+            <p class="plataforma">PC · Clave digital</p>
+            <h1>Cyberpunk 2077</h1>
+            <p>
+              Un RPG de acción en primera persona ambientado en Night City, una metrópolis
+              futurista. Crea a V, elige tu estilo de juego y decide tu camino.
+            </p>
+            <div class="caja-compra">
+              <p class="precio"><s>59,99 €</s> <strong>29,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+            <dl class="datos">
+              <dt>Desarrollador</dt>
+              <dd>CD Projekt RED</dd>
+              <dt>Distribuidor</dt>
+              <dd>CD Projekt</dd>
+              <dt>Género</dt>
+              <dd>RPG de acción</dd>
+              <dt>Lanzamiento</dt>
+              <dd>10 de diciembre de 2020</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
+      <article class="ficha" id="red-dead-redemption-2" data-id="3" data-precio="23.99">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Portada de Red Dead Redemption 2"
+            style="--img: url('img/red-dead-redemption-2.jpg')"
+          >
+            <span class="descuento">-60%</span>
+          </div>
+          <div>
+            <p class="plataforma">PC · Clave digital</p>
+            <h1>Red Dead Redemption 2</h1>
+            <p>
+              Una aventura de acción en el Salvaje Oeste de 1899. Acompaña a Arthur Morgan y a su
+              banda mientras huyen de la ley en un enorme mundo abierto.
+            </p>
+            <div class="caja-compra">
+              <p class="precio"><s>59,99 €</s> <strong>23,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+            <dl class="datos">
+              <dt>Desarrollador</dt>
+              <dd>Rockstar Games</dd>
+              <dt>Distribuidor</dt>
+              <dd>Rockstar Games</dd>
+              <dt>Género</dt>
+              <dd>Acción y aventura</dd>
+              <dt>Lanzamiento</dt>
+              <dd>5 de noviembre de 2019 (PC)</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
+      <article class="ficha" id="hades" data-id="4" data-precio="17.49">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Portada de Hades"
+            style="--img: url('img/hades.jpg')"
+          >
+            <span class="descuento">-30%</span>
+          </div>
+          <div>
+            <p class="plataforma">Switch · Clave digital</p>
+            <h1>Hades</h1>
+            <p>
+              Un roguelike de acción donde encarnas a Zagreo, hijo de Hades, que intenta escapar del
+              Inframundo. Cada intento es distinto al anterior.
+            </p>
+            <div class="caja-compra">
+              <p class="precio"><s>24,99 €</s> <strong>17,49 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+            <dl class="datos">
+              <dt>Desarrollador</dt>
+              <dd>Supergiant Games</dd>
+              <dt>Distribuidor</dt>
+              <dd>Supergiant Games</dd>
+              <dt>Género</dt>
+              <dd>Roguelike de acción</dd>
+              <dt>Lanzamiento</dt>
+              <dd>17 de septiembre de 2020</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
+      <article class="ficha" id="god-of-war-ragnarok" data-id="5" data-precio="59.99">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Portada de God of War Ragnarök"
+            style="--img: url('img/god-of-war-ragnarok.jpg')"
+          >
+            <span class="descuento">-25%</span>
+          </div>
+          <div>
+            <p class="plataforma">PlayStation · Clave digital</p>
+            <h1>God of War Ragnarök</h1>
+            <p>
+              Kratos y Atreus recorren los Nueve Reinos mientras se acerca el Ragnarök, en una
+              aventura de acción con combate contundente y mucha historia.
+            </p>
+            <div class="caja-compra">
+              <p class="precio"><s>79,99 €</s> <strong>59,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+            <dl class="datos">
+              <dt>Desarrollador</dt>
+              <dd>Santa Monica Studio</dd>
+              <dt>Distribuidor</dt>
+              <dd>Sony Interactive Entertainment</dd>
+              <dt>Género</dt>
+              <dd>Acción y aventura</dd>
+              <dt>Lanzamiento</dt>
+              <dd>9 de noviembre de 2022</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
+      <article class="ficha" id="zelda-totk" data-id="6" data-precio="69.99">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Portada de The Legend of Zelda: Tears of the Kingdom"
+            style="--img: url('img/zelda-totk.jpg')"
+          ></div>
+          <div>
+            <p class="plataforma">Switch · Clave digital</p>
+            <h1>The Legend of Zelda: Tears of the Kingdom</h1>
+            <p>
+              Link explora Hyrule y las islas del cielo con nuevas habilidades para construir,
+              combinar objetos y resolver puzles en un mundo abierto.
+            </p>
+            <div class="caja-compra">
+              <p class="precio"><strong>69,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+            <dl class="datos">
+              <dt>Desarrollador</dt>
+              <dd>Nintendo EPD</dd>
+              <dt>Distribuidor</dt>
+              <dd>Nintendo</dd>
+              <dt>Género</dt>
+              <dd>Aventura de acción</dd>
+              <dt>Lanzamiento</dt>
+              <dd>12 de mayo de 2023</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
+      <article class="ficha" id="forza-horizon-5" data-id="7" data-precio="29.99">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Portada de Forza Horizon 5"
+            style="--img: url('img/forza-horizon-5.jpg')"
+          >
+            <span class="descuento">-50%</span>
+          </div>
+          <div>
+            <p class="plataforma">Xbox · Clave digital</p>
+            <h1>Forza Horizon 5</h1>
+            <p>
+              Un juego de carreras de mundo abierto ambientado en México, con cientos de coches,
+              eventos y paisajes muy distintos.
+            </p>
+            <div class="caja-compra">
+              <p class="precio"><s>59,99 €</s> <strong>29,99 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+            <dl class="datos">
+              <dt>Desarrollador</dt>
+              <dd>Playground Games</dd>
+              <dt>Distribuidor</dt>
+              <dd>Xbox Game Studios</dd>
+              <dt>Género</dt>
+              <dd>Carreras</dd>
+              <dt>Lanzamiento</dt>
+              <dd>9 de noviembre de 2021</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
+      <article class="ficha" id="hollow-knight" data-id="8" data-precio="7.49">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Portada de Hollow Knight"
+            style="--img: url('img/hollow-knight.jpg')"
+          >
+            <span class="descuento">-50%</span>
+          </div>
+          <div>
+            <p class="plataforma">PC · Clave digital</p>
+            <h1>Hollow Knight</h1>
+            <p>
+              Un metroidvania 2D de acción y aventura: explora el reino subterráneo de Hallownest,
+              combate contra insectos y descubre sus secretos.
+            </p>
+            <div class="caja-compra">
+              <p class="precio"><s>14,99 €</s> <strong>7,49 €</strong></p>
+              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+            </div>
+            <dl class="datos">
+              <dt>Desarrollador</dt>
+              <dd>Team Cherry</dd>
+              <dt>Distribuidor</dt>
+              <dd>Team Cherry</dd>
+              <dt>Género</dt>
+              <dd>Metroidvania</dd>
+              <dt>Lanzamiento</dt>
+              <dd>24 de febrero de 2017</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
     </main>
-
     <footer>
       <div class="contenedor pie">
         <div>
@@ -76,8 +311,21 @@
           <ul>
             <li><a href="catalogo.html">Catálogo</a></li>
             <li><a href="carrito.html">Carrito</a></li>
+            <li><a href="login.html">Mi cuenta</a></li>
           </ul>
         </div>
+        <form class="newsletter" action="#">
+          <h4>Recibe ofertas</h4>
+          <div class="buscador">
+            <input
+              type="email"
+              name="email"
+              placeholder="Tu correo"
+              aria-label="Tu correo"
+              required
+            /><button type="submit">Suscribirme</button>
+          </div>
+        </form>
       </div>
     </footer>
   </body>
