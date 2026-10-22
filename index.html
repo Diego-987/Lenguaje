@@ -3,177 +3,253 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>PixelPlay | Claves de videojuegos</title>
+    <title>AutoCompara | Comparador de coches</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="cabecera">
       <div class="contenedor fila">
-        <a class="logo" href="index.html">🎮 PixelPlay</a>
+        <a class="logo" href="index.html">🚗 AutoCompara</a>
         <form class="buscador" action="catalogo.html" role="search">
-          <input type="search" name="q" placeholder="Buscar juegos" aria-label="Buscar juegos" />
+          <input
+            type="search"
+            name="q"
+            placeholder="Buscar marca o modelo"
+            aria-label="Buscar marca o modelo"
+          />
           <button type="submit">Buscar</button>
         </form>
         <nav>
           <ul class="menu">
             <li><a href="index.html" aria-current="page">Inicio</a></li>
             <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="comparador.html">Comparador</a></li>
             <li><a href="login.html">Entrar</a></li>
           </ul>
         </nav>
-        <a id="carrito" href="carrito.html">🛒 Carrito: <span id="contador">0</span></a>
+        <a id="comparar" href="comparador.html">⚖️ Comparar: <span id="contador">0</span></a>
       </div>
     </header>
-
     <main>
       <section class="hero">
         <div class="contenedor">
-          <h1>Tus próximos juegos, al mejor precio</h1>
-          <p>Claves digitales para PC, PlayStation, Xbox y Switch con entrega inmediata.</p>
+          <h1>Compara coches de todo tipo</h1>
+          <p>
+            Utilitarios, SUV, eléctricos, deportivos y más. Pon sus características una al lado de
+            otra y elige con datos.
+          </p>
           <a class="boton" href="catalogo.html">Ver catálogo</a>
+          <a class="boton boton-borde" href="comparador.html">Ir al comparador</a>
         </div>
       </section>
 
       <section class="contenedor">
-        <h2>Compra por plataforma</h2>
-        <div class="plataformas">
-          <a class="plataforma-caja" href="catalogo.html" data-plataforma="pc">PC</a>
-          <a class="plataforma-caja" href="catalogo.html" data-plataforma="playstation"
-            >PlayStation</a
+        <h2>Busca por tipo</h2>
+        <div class="categorias">
+          <a class="categoria-caja" href="catalogo.html" data-tipo="utilitario"
+            ><span>🚗</span>Utilitario</a
           >
-          <a class="plataforma-caja" href="catalogo.html" data-plataforma="xbox">Xbox</a>
-          <a class="plataforma-caja" href="catalogo.html" data-plataforma="switch">Switch</a>
+          <a class="categoria-caja" href="catalogo.html" data-tipo="compacto"
+            ><span>🚘</span>Compacto</a
+          >
+          <a class="categoria-caja" href="catalogo.html" data-tipo="berlina"
+            ><span>🚓</span>Berlina</a
+          >
+          <a class="categoria-caja" href="catalogo.html" data-tipo="suv"><span>🚙</span>SUV</a>
+          <a class="categoria-caja" href="catalogo.html" data-tipo="pick-up"
+            ><span>🛻</span>Pick-up</a
+          >
+          <a class="categoria-caja" href="catalogo.html" data-tipo="deportivo"
+            ><span>🏎️</span>Deportivo</a
+          >
+          <a class="categoria-caja" href="catalogo.html" data-combustible="eléctrico"
+            ><span>⚡</span>Eléctrico</a
+          >
+          <a class="categoria-caja" href="catalogo.html" data-combustible="híbrido"
+            ><span>🔋</span>Híbrido</a
+          >
         </div>
       </section>
 
       <section class="contenedor">
-        <h2>Ofertas destacadas</h2>
+        <h2>Coches destacados</h2>
         <div class="rejilla">
-          <article class="tarjeta" data-id="1" data-precio="35.99" data-plataforma="pc">
+          <article
+            class="tarjeta"
+            data-slug="volkswagen-golf"
+            data-tipo="compacto"
+            data-combustible="gasolina"
+            data-precio="28000"
+          >
             <div
               class="portada"
               role="img"
-              aria-label="Portada de Elden Ring"
-              style="--img: url('img/elden-ring.jpg')"
+              aria-label="Volkswagen Golf"
+              style="--img: url('img/volkswagen-golf.jpg')"
             >
-              <span class="descuento">-40%</span>
+              <span class="etiqueta">Compacto</span>
             </div>
             <div class="info">
-              <p class="plataforma">PC</p>
-              <h3 class="titulo"><a href="juego.html#elden-ring">Elden Ring</a></h3>
-              <p class="precio"><s>59,99 €</s> <strong>35,99 €</strong></p>
-              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+              <p class="marca">Volkswagen</p>
+              <h3 class="titulo"><a href="ficha.html#volkswagen-golf">Golf</a></h3>
+              <ul class="specs">
+                <li>Gasolina</li>
+                <li>150 CV</li>
+                <li>380 L</li>
+              </ul>
+              <p class="precio"><small>Desde</small> <strong>28.000 €</strong></p>
+              <label class="comparar"
+                ><input type="checkbox" name="comparar" value="volkswagen-golf" /> Comparar</label
+              >
             </div>
           </article>
-          <article class="tarjeta" data-id="2" data-precio="29.99" data-plataforma="pc">
+          <article
+            class="tarjeta"
+            data-slug="toyota-rav4"
+            data-tipo="suv"
+            data-combustible="híbrido"
+            data-precio="40000"
+          >
             <div
               class="portada"
               role="img"
-              aria-label="Portada de Cyberpunk 2077"
-              style="--img: url('img/cyberpunk-2077.jpg')"
+              aria-label="Toyota RAV4"
+              style="--img: url('img/toyota-rav4.jpg')"
             >
-              <span class="descuento">-50%</span>
+              <span class="etiqueta">SUV</span>
             </div>
             <div class="info">
-              <p class="plataforma">PC</p>
-              <h3 class="titulo"><a href="juego.html#cyberpunk-2077">Cyberpunk 2077</a></h3>
-              <p class="precio"><s>59,99 €</s> <strong>29,99 €</strong></p>
-              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+              <p class="marca">Toyota</p>
+              <h3 class="titulo"><a href="ficha.html#toyota-rav4">RAV4</a></h3>
+              <ul class="specs">
+                <li>Híbrido</li>
+                <li>222 CV</li>
+                <li>580 L</li>
+              </ul>
+              <p class="precio"><small>Desde</small> <strong>40.000 €</strong></p>
+              <label class="comparar"
+                ><input type="checkbox" name="comparar" value="toyota-rav4" /> Comparar</label
+              >
             </div>
           </article>
-          <article class="tarjeta" data-id="3" data-precio="23.99" data-plataforma="pc">
+          <article
+            class="tarjeta"
+            data-slug="volkswagen-id3"
+            data-tipo="compacto"
+            data-combustible="eléctrico"
+            data-precio="36000"
+          >
             <div
               class="portada"
               role="img"
-              aria-label="Portada de Red Dead Redemption 2"
-              style="--img: url('img/red-dead-redemption-2.jpg')"
+              aria-label="Volkswagen ID.3"
+              style="--img: url('img/volkswagen-id3.jpg')"
             >
-              <span class="descuento">-60%</span>
+              <span class="etiqueta">Compacto</span>
             </div>
             <div class="info">
-              <p class="plataforma">PC</p>
-              <h3 class="titulo">
-                <a href="juego.html#red-dead-redemption-2">Red Dead Redemption 2</a>
-              </h3>
-              <p class="precio"><s>59,99 €</s> <strong>23,99 €</strong></p>
-              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+              <p class="marca">Volkswagen</p>
+              <h3 class="titulo"><a href="ficha.html#volkswagen-id3">ID.3</a></h3>
+              <ul class="specs">
+                <li>Eléctrico</li>
+                <li>204 CV</li>
+                <li>385 L</li>
+              </ul>
+              <p class="precio"><small>Desde</small> <strong>36.000 €</strong></p>
+              <!-- label envuelve al checkbox: al pulsar el texto también se marca -->
+              <label class="comparar"
+                ><input type="checkbox" name="comparar" value="volkswagen-id3" /> Comparar</label
+              >
             </div>
           </article>
-          <article class="tarjeta" data-id="4" data-precio="17.49" data-plataforma="switch">
+          <article
+            class="tarjeta"
+            data-slug="ford-mustang"
+            data-tipo="deportivo"
+            data-combustible="gasolina"
+            data-precio="62000"
+          >
             <div
               class="portada"
               role="img"
-              aria-label="Portada de Hades"
-              style="--img: url('img/hades.jpg')"
+              aria-label="Ford Mustang"
+              style="--img: url('img/ford-mustang.jpg')"
             >
-              <span class="descuento">-30%</span>
+              <span class="etiqueta">Deportivo</span>
             </div>
             <div class="info">
-              <p class="plataforma">Switch</p>
-              <h3 class="titulo"><a href="juego.html#hades">Hades</a></h3>
-              <p class="precio"><s>24,99 €</s> <strong>17,49 €</strong></p>
-              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
+              <p class="marca">Ford</p>
+              <h3 class="titulo"><a href="ficha.html#ford-mustang">Mustang</a></h3>
+              <ul class="specs">
+                <li>Gasolina</li>
+                <li>450 CV</li>
+                <li>380 L</li>
+              </ul>
+              <p class="precio"><small>Desde</small> <strong>62.000 €</strong></p>
+              <label class="comparar"
+                ><input type="checkbox" name="comparar" value="ford-mustang" /> Comparar</label
+              >
             </div>
           </article>
         </div>
       </section>
 
       <section class="contenedor">
-        <h2>Por qué comprar con nosotros</h2>
+        <h2>Cómo funciona</h2>
         <div class="ventajas">
           <div class="ventaja">
-            <h3>Entrega inmediata</h3>
-            <p>Recibes la clave por correo en cuanto se confirma el pago.</p>
+            <span class="num">1</span>
+            <h3>Elige</h3>
+            <p>Explora el catálogo y filtra por tipo, combustible o precio.</p>
           </div>
           <div class="ventaja">
-            <h3>Pago seguro</h3>
-            <p>Tarjeta, PayPal y otros métodos protegidos.</p>
+            <span class="num">2</span>
+            <h3>Compara</h3>
+            <p>Marca hasta 3 coches y mira sus datos lado a lado.</p>
           </div>
           <div class="ventaja">
-            <h3>Soporte en español</h3>
-            <p>Te ayudamos si tienes algún problema con tu clave.</p>
+            <span class="num">3</span>
+            <h3>Decide</h3>
+            <p>Consulta la ficha completa de cada modelo antes de decidir.</p>
           </div>
         </div>
       </section>
+
       <section class="contenedor faq">
         <h2>Preguntas frecuentes</h2>
         <details>
-          <summary>¿Cómo recibo mi clave?</summary>
-          <p>Te la enviamos por correo en cuanto se confirma el pago.</p>
-        </details>
-        <details>
-          <summary>¿Qué métodos de pago hay?</summary>
-          <p>Tarjeta, PayPal y otros métodos seguros.</p>
-        </details>
-        <details>
-          <summary>¿Puedo usar la clave en mi plataforma?</summary>
+          <summary>¿Los precios y datos son reales?</summary>
           <p>
-            Cada juego indica su plataforma. Comprueba que coincide con la tuya antes de comprar.
+            Son orientativos y pueden variar según versión y año. Consulta siempre al fabricante o
+            concesionario.
           </p>
         </details>
         <details>
-          <summary>¿Y si mi clave no funciona?</summary>
-          <p>Escríbenos y revisaremos tu pedido.</p>
+          <summary>¿Cuántos coches puedo comparar?</summary>
+          <p>Hasta 3 a la vez.</p>
+        </details>
+        <details>
+          <summary>¿Necesito una cuenta?</summary>
+          <p>No para comparar. La cuenta servirá más adelante para guardar tus comparaciones.</p>
         </details>
       </section>
     </main>
-
     <footer>
       <div class="contenedor pie">
         <div>
-          <h4>PixelPlay</h4>
-          <p>Proyecto de aula</p>
+          <h4>AutoCompara</h4>
+          <p>Proyecto de aula. Datos orientativos.</p>
         </div>
         <div>
-          <h4>Tienda</h4>
+          <h4>Explora</h4>
           <ul>
             <li><a href="catalogo.html">Catálogo</a></li>
-            <li><a href="carrito.html">Carrito</a></li>
+            <li><a href="comparador.html">Comparador</a></li>
             <li><a href="login.html">Mi cuenta</a></li>
           </ul>
         </div>
         <form class="newsletter" action="#">
-          <h4>Recibe ofertas</h4>
+          <h4>Novedades</h4>
           <div class="buscador">
             <input
               type="email"

@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ficha del coche | AutoCompara</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="cabecera">
+      <div class="contenedor fila">
+        <a class="logo" href="index.html">🚗 AutoCompara</a>
+        <form class="buscador" action="catalogo.html" role="search">
+          <input
+            type="search"
+            name="q"
+            placeholder="Buscar marca o modelo"
+            aria-label="Buscar marca o modelo"
+          />
+          <button type="submit">Buscar</button>
+        </form>
+        <nav>
+          <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="comparador.html">Comparador</a></li>
+            <li><a href="login.html">Entrar</a></li>
+          </ul>
+        </nav>
+        <a id="comparar" href="comparador.html">⚖️ Comparar: <span id="contador">0</span></a>
+      </div>
+    </header>
+    <main class="contenedor">
+      <nav class="migas" aria-label="Ruta">
+        <a href="index.html">Inicio</a> / <a href="catalogo.html">Catálogo</a> / Ficha
+      </nav>
+      <article class="ficha" id="dacia-sandero" data-slug="dacia-sandero" data-precio="12500">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Dacia Sandero"
+            style="--img: url('img/dacia-sandero.jpg')"
+          >
+            <span class="etiqueta">Utilitario</span>
+          </div>
+          <div>
+            <p class="marca">Dacia</p>
+            <h1>Sandero</h1>
+            <p>
+              Utilitario sencillo y económico, pensado para moverse por ciudad sin gastar de más.
+            </p>
+            <div class="caja-precio">
+              <p class="precio"><small>Desde</small> <strong>12.500 €</strong></p>
+              <button class="boton boton-ancho" type="button">Añadir al comparador</button>
+            </div>
+            <h2>Puntos fuertes</h2>
+            <ul class="pros">
+              <li>Precio muy contenido</li>
+              <li>Mantenimiento económico</li>
+              <li>Maletero generoso para su tamaño</li>
+            </ul>
+            <h2>Ficha técnica</h2>
+            <dl class="datos">
+              <dt>Tipo</dt>
+              <dd>Utilitario</dd>
+              <dt>Combustible</dt>
+              <dd>Gasolina</dd>
+              <dt>Potencia</dt>
+              <dd>90 CV</dd>
+              <dt>Consumo / autonomía</dt>
+              <dd>≈ 5,6 l/100 km</dd>
+              <dt>Maletero</dt>
+              <dd>328 L</dd>
+              <dt>Plazas</dt>
+              <dd>5</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
+      <article class="ficha" id="volkswagen-golf" data-slug="volkswagen-golf" data-precio="28000">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Volkswagen Golf"
+            style="--img: url('img/volkswagen-golf.jpg')"
+          >
+            <span class="etiqueta">Compacto</span>
+          </div>
+          <div>
+            <p class="marca">Volkswagen</p>
+            <h1>Golf</h1>
+            <p>
+              Compacto equilibrado y muy completo, referencia del segmento por su comportamiento y
+              acabado.
+            </p>
+            <div class="caja-precio">
+              <p class="precio"><small>Desde</small> <strong>28.000 €</strong></p>
+              <button class="boton boton-ancho" type="button">Añadir al comparador</button>
+            </div>
+            <h2>Puntos fuertes</h2>
+            <ul class="pros">
+              <li>Conducción refinada</li>
+              <li>Interior bien acabado</li>
+              <li>Buena tecnología de serie</li>
+            </ul>
+            <h2>Ficha técnica</h2>
+            <dl class="datos">
+              <dt>Tipo</dt>
+              <dd>Compacto</dd>
+              <dt>Combustible</dt>
+              <dd>Gasolina</dd>
+              <dt>Potencia</dt>
+              <dd>150 CV</dd>
+              <dt>Consumo / autonomía</dt>
+              <dd>≈ 5,5 l/100 km</dd>
+              <dt>Maletero</dt>
+              <dd>380 L</dd>
+              <dt>Plazas</dt>
+              <dd>5</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
+      <article class="ficha" id="toyota-corolla" data-slug="toyota-corolla" data-precio="27500">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Toyota Corolla"
+            style="--img: url('img/toyota-corolla.jpg')"
+          >
+            <span class="etiqueta">Compacto</span>
+          </div>
+          <div>
+            <p class="marca">Toyota</p>
+            <h1>Corolla</h1>
+            <p>
+              Compacto híbrido pensado para gastar poco en el día a día, sin necesidad de
+              enchufarlo.
+            </p>
+            <div class="caja-precio">
+              <p class="precio"><small>Desde</small> <strong>27.500 €</strong></p>
+              <button class="boton boton-ancho" type="button">Añadir al comparador</button>
+            </div>
+            <h2>Puntos fuertes</h2>
+            <ul class="pros">
+              <li>Consumo muy bajo</li>
+              <li>Fiabilidad reconocida</li>
+              <li>Conducción suave en ciudad</li>
+            </ul>
+            <h2>Ficha técnica</h2>
+            <dl class="datos">
+              <dt>Tipo</dt>
+              <dd>Compacto</dd>
+              <dt>Combustible</dt>
+              <dd>Híbrido</dd>
+              <dt>Potencia</dt>
+              <dd>140 CV</dd>
+              <dt>Consumo / autonomía</dt>
+              <dd>≈ 4,5 l/100 km</dd>
+              <dt>Maletero</dt>
+              <dd>361 L</dd>
+              <dt>Plazas</dt>
+              <dd>5</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
+      <article class="ficha" id="volkswagen-id3" data-slug="volkswagen-id3" data-precio="36000">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Volkswagen ID.3"
+            style="--img: url('img/volkswagen-id3.jpg')"
+          >
+            <span class="etiqueta">Compacto</span>
+          </div>
+          <div>
+            <p class="marca">Volkswagen</p>
+            <h1>ID.3</h1>
+            <p>
+              Compacto 100 % eléctrico con autonomía suficiente para el uso diario y viajes cortos.
+            </p>
+            <div class="caja-precio">
+              <p class="precio"><small>Desde</small> <strong>36.000 €</strong></p>
+              <button class="boton boton-ancho" type="button">Añadir al comparador</button>
+            </div>
+            <h2>Puntos fuertes</h2>
+            <ul class="pros">
+              <li>Cero emisiones locales</li>
+              <li>Silencioso y ágil</li>
+              <li>Se puede recargar en casa</li>
+            </ul>
+            <h2>Ficha técnica</h2>
+            <dl class="datos">
+              <dt>Tipo</dt>
+              <dd>Compacto</dd>
+              <dt>Combustible</dt>
+              <dd>Eléctrico</dd>
+              <dt>Potencia</dt>
+              <dd>204 CV</dd>
+              <dt>Consumo / autonomía</dt>
+              <dd>≈ 430 km de autonomía</dd>
+              <dt>Maletero</dt>
+              <dd>385 L</dd>
+              <dt>Plazas</dt>
+              <dd>5</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
+      <article class="ficha" id="ford-mustang" data-slug="ford-mustang" data-precio="62000">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Ford Mustang"
+            style="--img: url('img/ford-mustang.jpg')"
+          >
+            <span class="etiqueta">Deportivo</span>
+          </div>
+          <div>
+            <p class="marca">Ford</p>
+            <h1>Mustang</h1>
+            <p>
+              Cupé deportivo con motor V8, con el carácter y el sonido de los deportivos clásicos.
+            </p>
+            <div class="caja-precio">
+              <p class="precio"><small>Desde</small> <strong>62.000 €</strong></p>
+              <button class="boton boton-ancho" type="button">Añadir al comparador</button>
+            </div>
+            <h2>Puntos fuertes</h2>
+            <ul class="pros">
+              <li>Motor V8 de 5,0 litros</li>
+              <li>Diseño icónico</li>
+              <li>Tracción trasera</li>
+            </ul>
+            <h2>Ficha técnica</h2>
+            <dl class="datos">
+              <dt>Tipo</dt>
+              <dd>Deportivo</dd>
+              <dt>Combustible</dt>
+              <dd>Gasolina</dd>
+              <dt>Potencia</dt>
+              <dd>450 CV</dd>
+              <dt>Consumo / autonomía</dt>
+              <dd>≈ 12 l/100 km</dd>
+              <dt>Maletero</dt>
+              <dd>380 L</dd>
+              <dt>Plazas</dt>
+              <dd>4</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
+      <article class="ficha" id="toyota-rav4" data-slug="toyota-rav4" data-precio="40000">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Toyota RAV4"
+            style="--img: url('img/toyota-rav4.jpg')"
+          >
+            <span class="etiqueta">SUV</span>
+          </div>
+          <div>
+            <p class="marca">Toyota</p>
+            <h1>RAV4</h1>
+            <p>
+              SUV híbrido versátil, con espacio para la familia y un consumo contenido para su
+              tamaño.
+            </p>
+            <div class="caja-precio">
+              <p class="precio"><small>Desde</small> <strong>40.000 €</strong></p>
+              <button class="boton boton-ancho" type="button">Añadir al comparador</button>
+            </div>
+            <h2>Puntos fuertes</h2>
+            <ul class="pros">
+              <li>Mucho espacio interior</li>
+              <li>Tracción total disponible</li>
+              <li>Consumo contenido</li>
+            </ul>
+            <h2>Ficha técnica</h2>
+            <dl class="datos">
+              <dt>Tipo</dt>
+              <dd>SUV</dd>
+              <dt>Combustible</dt>
+              <dd>Híbrido</dd>
+              <dt>Potencia</dt>
+              <dd>222 CV</dd>
+              <dt>Consumo / autonomía</dt>
+              <dd>≈ 5,8 l/100 km</dd>
+              <dt>Maletero</dt>
+              <dd>580 L</dd>
+              <dt>Plazas</dt>
+              <dd>5</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
+      <article class="ficha" id="ford-ranger" data-slug="ford-ranger" data-precio="38000">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Ford Ranger"
+            style="--img: url('img/ford-ranger.jpg')"
+          >
+            <span class="etiqueta">Pick-up</span>
+          </div>
+          <div>
+            <p class="marca">Ford</p>
+            <h1>Ranger</h1>
+            <p>
+              Pick-up robusta para trabajo y ocio, con caja de carga y buena capacidad en terreno
+              difícil.
+            </p>
+            <div class="caja-precio">
+              <p class="precio"><small>Desde</small> <strong>38.000 €</strong></p>
+              <button class="boton boton-ancho" type="button">Añadir al comparador</button>
+            </div>
+            <h2>Puntos fuertes</h2>
+            <ul class="pros">
+              <li>Caja de carga útil</li>
+              <li>Capacidad de remolque</li>
+              <li>Resistente fuera del asfalto</li>
+            </ul>
+            <h2>Ficha técnica</h2>
+            <dl class="datos">
+              <dt>Tipo</dt>
+              <dd>Pick-up</dd>
+              <dt>Combustible</dt>
+              <dd>Diésel</dd>
+              <dt>Potencia</dt>
+              <dd>170 CV</dd>
+              <dt>Consumo / autonomía</dt>
+              <dd>≈ 8 l/100 km</dd>
+              <dt>Maletero</dt>
+              <dd>Caja de carga</dd>
+              <dt>Plazas</dt>
+              <dd>5</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
+      <article class="ficha" id="mercedes-clase-c" data-slug="mercedes-clase-c" data-precio="52000">
+        <div class="detalle">
+          <div
+            class="portada"
+            role="img"
+            aria-label="Mercedes-Benz Clase C"
+            style="--img: url('img/mercedes-clase-c.jpg')"
+          >
+            <span class="etiqueta">Berlina</span>
+          </div>
+          <div>
+            <p class="marca">Mercedes-Benz</p>
+            <h1>Clase C</h1>
+            <p>Berlina premium con acabados cuidados y mucha tecnología a bordo.</p>
+            <div class="caja-precio">
+              <p class="precio"><small>Desde</small> <strong>52.000 €</strong></p>
+              <button class="boton boton-ancho" type="button">Añadir al comparador</button>
+            </div>
+            <h2>Puntos fuertes</h2>
+            <ul class="pros">
+              <li>Interior de alta calidad</li>
+              <li>Confort en carretera</li>
+              <li>Tecnología avanzada</li>
+            </ul>
+            <h2>Ficha técnica</h2>
+            <dl class="datos">
+              <dt>Tipo</dt>
+              <dd>Berlina</dd>
+              <dt>Combustible</dt>
+              <dd>Gasolina</dd>
+              <dt>Potencia</dt>
+              <dd>204 CV</dd>
+              <dt>Consumo / autonomía</dt>
+              <dd>≈ 7 l/100 km</dd>
+              <dt>Maletero</dt>
+              <dd>455 L</dd>
+              <dt>Plazas</dt>
+              <dd>5</dd>
+            </dl>
+          </div>
+        </div>
+      </article>
+    </main>
+    <footer>
+      <div class="contenedor pie">
+        <div>
+          <h4>AutoCompara</h4>
+          <p>Proyecto de aula. Datos orientativos.</p>
+        </div>
+        <div>
+          <h4>Explora</h4>
+          <ul>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="comparador.html">Comparador</a></li>
+            <li><a href="login.html">Mi cuenta</a></li>
+          </ul>
+        </div>
+        <form class="newsletter" action="#">
+          <h4>Novedades</h4>
+          <div class="buscador">
+            <input
+              type="email"
+              name="email"
+              placeholder="Tu correo"
+              aria-label="Tu correo"
+              required
+            /><button type="submit">Suscribirme</button>
+          </div>
+        </form>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -3,51 +3,65 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Catálogo | PixelPlay</title>
+    <title>Catálogo | AutoCompara</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="cabecera">
       <div class="contenedor fila">
-        <a class="logo" href="index.html">🎮 PixelPlay</a>
+        <a class="logo" href="index.html">🚗 AutoCompara</a>
         <form class="buscador" action="catalogo.html" role="search">
-          <input type="search" name="q" placeholder="Buscar juegos" aria-label="Buscar juegos" />
+          <input
+            type="search"
+            name="q"
+            placeholder="Buscar marca o modelo"
+            aria-label="Buscar marca o modelo"
+          />
           <button type="submit">Buscar</button>
         </form>
         <nav>
           <ul class="menu">
             <li><a href="index.html">Inicio</a></li>
             <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+            <li><a href="comparador.html">Comparador</a></li>
             <li><a href="login.html">Entrar</a></li>
           </ul>
         </nav>
-        <a id="carrito" href="carrito.html">🛒 Carrito: <span id="contador">0</span></a>
+        <a id="comparar" href="comparador.html">⚖️ Comparar: <span id="contador">0</span></a>
       </div>
     </header>
-
     <main class="contenedor">
-      <h1>Catálogo</h1>
+      <h1>Catálogo de coches</h1>
       <div class="catalogo">
         <aside class="filtros">
           <form>
             <fieldset>
-              <legend>Plataforma</legend>
-              <label><input type="checkbox" name="plataforma" value="pc" /> PC</label>
+              <legend>Tipo</legend>
+              <label><input type="checkbox" name="tipo" value="utilitario" /> Utilitario</label>
+              <label><input type="checkbox" name="tipo" value="compacto" /> Compacto</label>
+              <label><input type="checkbox" name="tipo" value="berlina" /> Berlina</label>
+              <label><input type="checkbox" name="tipo" value="suv" /> SUV</label>
+              <label><input type="checkbox" name="tipo" value="pick-up" /> Pick-up</label>
+              <label><input type="checkbox" name="tipo" value="deportivo" /> Deportivo</label>
+            </fieldset>
+            <fieldset>
+              <legend>Combustible</legend>
+              <label><input type="checkbox" name="combustible" value="gasolina" /> Gasolina</label>
+              <label><input type="checkbox" name="combustible" value="diésel" /> Diésel</label>
+              <label><input type="checkbox" name="combustible" value="híbrido" /> Híbrido</label>
               <label
-                ><input type="checkbox" name="plataforma" value="playstation" /> PlayStation</label
+                ><input type="checkbox" name="combustible" value="eléctrico" /> Eléctrico</label
               >
-              <label><input type="checkbox" name="plataforma" value="xbox" /> Xbox</label>
-              <label><input type="checkbox" name="plataforma" value="switch" /> Switch</label>
             </fieldset>
             <fieldset>
               <legend>Precio máximo</legend>
               <input
                 type="range"
                 name="precio"
-                min="5"
-                max="80"
-                step="5"
-                value="80"
+                min="10000"
+                max="70000"
+                step="5000"
+                value="70000"
                 aria-label="Precio máximo"
               />
             </fieldset>
@@ -57,165 +71,269 @@
                 <option value="relevancia">Relevancia</option>
                 <option value="precio-asc">Precio: menor a mayor</option>
                 <option value="precio-desc">Precio: mayor a menor</option>
+                <option value="potencia-desc">Potencia: mayor a menor</option>
               </select>
             </fieldset>
-            <button class="boton boton-comprar" type="submit">Aplicar filtros</button>
+            <button class="boton boton-ancho" type="submit">Aplicar filtros</button>
           </form>
         </aside>
-
-        <div class="rejilla">
-          <article class="tarjeta" data-id="1" data-precio="35.99" data-plataforma="pc">
-            <div
-              class="portada"
-              role="img"
-              aria-label="Portada de Elden Ring"
-              style="--img: url('img/elden-ring.jpg')"
+        <div>
+          <p class="resultados">8 coches · Marca los que quieras comparar</p>
+          <div class="rejilla">
+            <article
+              class="tarjeta"
+              data-slug="dacia-sandero"
+              data-tipo="utilitario"
+              data-combustible="gasolina"
+              data-precio="12500"
             >
-              <span class="descuento">-40%</span>
-            </div>
-            <div class="info">
-              <p class="plataforma">PC</p>
-              <h3 class="titulo"><a href="juego.html#elden-ring">Elden Ring</a></h3>
-              <p class="precio"><s>59,99 €</s> <strong>35,99 €</strong></p>
-              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
-            </div>
-          </article>
-          <article class="tarjeta" data-id="2" data-precio="29.99" data-plataforma="pc">
-            <div
-              class="portada"
-              role="img"
-              aria-label="Portada de Cyberpunk 2077"
-              style="--img: url('img/cyberpunk-2077.jpg')"
+              <div
+                class="portada"
+                role="img"
+                aria-label="Dacia Sandero"
+                style="--img: url('img/dacia-sandero.jpg')"
+              >
+                <span class="etiqueta">Utilitario</span>
+              </div>
+              <div class="info">
+                <p class="marca">Dacia</p>
+                <h3 class="titulo"><a href="ficha.html#dacia-sandero">Sandero</a></h3>
+                <ul class="specs">
+                  <li>Gasolina</li>
+                  <li>90 CV</li>
+                  <li>328 L</li>
+                </ul>
+                <p class="precio"><small>Desde</small> <strong>12.500 €</strong></p>
+                <label class="comparar"
+                  ><input type="checkbox" name="comparar" value="dacia-sandero" /> Comparar</label
+                >
+              </div>
+            </article>
+            <article
+              class="tarjeta"
+              data-slug="volkswagen-golf"
+              data-tipo="compacto"
+              data-combustible="gasolina"
+              data-precio="28000"
             >
-              <span class="descuento">-50%</span>
-            </div>
-            <div class="info">
-              <p class="plataforma">PC</p>
-              <h3 class="titulo"><a href="juego.html#cyberpunk-2077">Cyberpunk 2077</a></h3>
-              <p class="precio"><s>59,99 €</s> <strong>29,99 €</strong></p>
-              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
-            </div>
-          </article>
-          <article class="tarjeta" data-id="3" data-precio="23.99" data-plataforma="pc">
-            <div
-              class="portada"
-              role="img"
-              aria-label="Portada de Red Dead Redemption 2"
-              style="--img: url('img/red-dead-redemption-2.jpg')"
+              <div
+                class="portada"
+                role="img"
+                aria-label="Volkswagen Golf"
+                style="--img: url('img/volkswagen-golf.jpg')"
+              >
+                <span class="etiqueta">Compacto</span>
+              </div>
+              <div class="info">
+                <p class="marca">Volkswagen</p>
+                <h3 class="titulo"><a href="ficha.html#volkswagen-golf">Golf</a></h3>
+                <ul class="specs">
+                  <li>Gasolina</li>
+                  <li>150 CV</li>
+                  <li>380 L</li>
+                </ul>
+                <p class="precio"><small>Desde</small> <strong>28.000 €</strong></p>
+                <label class="comparar"
+                  ><input type="checkbox" name="comparar" value="volkswagen-golf" /> Comparar</label
+                >
+              </div>
+            </article>
+            <article
+              class="tarjeta"
+              data-slug="toyota-corolla"
+              data-tipo="compacto"
+              data-combustible="híbrido"
+              data-precio="27500"
             >
-              <span class="descuento">-60%</span>
-            </div>
-            <div class="info">
-              <p class="plataforma">PC</p>
-              <h3 class="titulo">
-                <a href="juego.html#red-dead-redemption-2">Red Dead Redemption 2</a>
-              </h3>
-              <p class="precio"><s>59,99 €</s> <strong>23,99 €</strong></p>
-              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
-            </div>
-          </article>
-          <article class="tarjeta" data-id="4" data-precio="17.49" data-plataforma="switch">
-            <div
-              class="portada"
-              role="img"
-              aria-label="Portada de Hades"
-              style="--img: url('img/hades.jpg')"
+              <div
+                class="portada"
+                role="img"
+                aria-label="Toyota Corolla"
+                style="--img: url('img/toyota-corolla.jpg')"
+              >
+                <span class="etiqueta">Compacto</span>
+              </div>
+              <div class="info">
+                <p class="marca">Toyota</p>
+                <h3 class="titulo"><a href="ficha.html#toyota-corolla">Corolla</a></h3>
+                <ul class="specs">
+                  <li>Híbrido</li>
+                  <li>140 CV</li>
+                  <li>361 L</li>
+                </ul>
+                <p class="precio"><small>Desde</small> <strong>27.500 €</strong></p>
+                <label class="comparar"
+                  ><input type="checkbox" name="comparar" value="toyota-corolla" /> Comparar</label
+                >
+              </div>
+            </article>
+            <article
+              class="tarjeta"
+              data-slug="volkswagen-id3"
+              data-tipo="compacto"
+              data-combustible="eléctrico"
+              data-precio="36000"
             >
-              <span class="descuento">-30%</span>
-            </div>
-            <div class="info">
-              <p class="plataforma">Switch</p>
-              <h3 class="titulo"><a href="juego.html#hades">Hades</a></h3>
-              <p class="precio"><s>24,99 €</s> <strong>17,49 €</strong></p>
-              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
-            </div>
-          </article>
-          <article class="tarjeta" data-id="5" data-precio="59.99" data-plataforma="playstation">
-            <div
-              class="portada"
-              role="img"
-              aria-label="Portada de God of War Ragnarök"
-              style="--img: url('img/god-of-war-ragnarok.jpg')"
+              <div
+                class="portada"
+                role="img"
+                aria-label="Volkswagen ID.3"
+                style="--img: url('img/volkswagen-id3.jpg')"
+              >
+                <span class="etiqueta">Compacto</span>
+              </div>
+              <div class="info">
+                <p class="marca">Volkswagen</p>
+                <h3 class="titulo"><a href="ficha.html#volkswagen-id3">ID.3</a></h3>
+                <ul class="specs">
+                  <li>Eléctrico</li>
+                  <li>204 CV</li>
+                  <li>385 L</li>
+                </ul>
+                <p class="precio"><small>Desde</small> <strong>36.000 €</strong></p>
+                <label class="comparar"
+                  ><input type="checkbox" name="comparar" value="volkswagen-id3" /> Comparar</label
+                >
+              </div>
+            </article>
+            <article
+              class="tarjeta"
+              data-slug="ford-mustang"
+              data-tipo="deportivo"
+              data-combustible="gasolina"
+              data-precio="62000"
             >
-              <span class="descuento">-25%</span>
-            </div>
-            <div class="info">
-              <p class="plataforma">PlayStation</p>
-              <h3 class="titulo">
-                <a href="juego.html#god-of-war-ragnarok">God of War Ragnarök</a>
-              </h3>
-              <p class="precio"><s>79,99 €</s> <strong>59,99 €</strong></p>
-              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
-            </div>
-          </article>
-          <article class="tarjeta" data-id="6" data-precio="69.99" data-plataforma="switch">
-            <div
-              class="portada"
-              role="img"
-              aria-label="Portada de The Legend of Zelda: Tears of the Kingdom"
-              style="--img: url('img/zelda-totk.jpg')"
-            ></div>
-            <div class="info">
-              <p class="plataforma">Switch</p>
-              <h3 class="titulo">
-                <a href="juego.html#zelda-totk">The Legend of Zelda: Tears of the Kingdom</a>
-              </h3>
-              <p class="precio"><strong>69,99 €</strong></p>
-              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
-            </div>
-          </article>
-          <article class="tarjeta" data-id="7" data-precio="29.99" data-plataforma="xbox">
-            <div
-              class="portada"
-              role="img"
-              aria-label="Portada de Forza Horizon 5"
-              style="--img: url('img/forza-horizon-5.jpg')"
+              <div
+                class="portada"
+                role="img"
+                aria-label="Ford Mustang"
+                style="--img: url('img/ford-mustang.jpg')"
+              >
+                <span class="etiqueta">Deportivo</span>
+              </div>
+              <div class="info">
+                <p class="marca">Ford</p>
+                <h3 class="titulo"><a href="ficha.html#ford-mustang">Mustang</a></h3>
+                <ul class="specs">
+                  <li>Gasolina</li>
+                  <li>450 CV</li>
+                  <li>380 L</li>
+                </ul>
+                <p class="precio"><small>Desde</small> <strong>62.000 €</strong></p>
+                <label class="comparar"
+                  ><input type="checkbox" name="comparar" value="ford-mustang" /> Comparar</label
+                >
+              </div>
+            </article>
+            <article
+              class="tarjeta"
+              data-slug="toyota-rav4"
+              data-tipo="suv"
+              data-combustible="híbrido"
+              data-precio="40000"
             >
-              <span class="descuento">-50%</span>
-            </div>
-            <div class="info">
-              <p class="plataforma">Xbox</p>
-              <h3 class="titulo"><a href="juego.html#forza-horizon-5">Forza Horizon 5</a></h3>
-              <p class="precio"><s>59,99 €</s> <strong>29,99 €</strong></p>
-              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
-            </div>
-          </article>
-          <article class="tarjeta" data-id="8" data-precio="7.49" data-plataforma="pc">
-            <div
-              class="portada"
-              role="img"
-              aria-label="Portada de Hollow Knight"
-              style="--img: url('img/hollow-knight.jpg')"
+              <div
+                class="portada"
+                role="img"
+                aria-label="Toyota RAV4"
+                style="--img: url('img/toyota-rav4.jpg')"
+              >
+                <span class="etiqueta">SUV</span>
+              </div>
+              <div class="info">
+                <p class="marca">Toyota</p>
+                <h3 class="titulo"><a href="ficha.html#toyota-rav4">RAV4</a></h3>
+                <ul class="specs">
+                  <li>Híbrido</li>
+                  <li>222 CV</li>
+                  <li>580 L</li>
+                </ul>
+                <p class="precio"><small>Desde</small> <strong>40.000 €</strong></p>
+                <label class="comparar"
+                  ><input type="checkbox" name="comparar" value="toyota-rav4" /> Comparar</label
+                >
+              </div>
+            </article>
+            <article
+              class="tarjeta"
+              data-slug="ford-ranger"
+              data-tipo="pick-up"
+              data-combustible="diésel"
+              data-precio="38000"
             >
-              <span class="descuento">-50%</span>
-            </div>
-            <div class="info">
-              <p class="plataforma">PC</p>
-              <h3 class="titulo"><a href="juego.html#hollow-knight">Hollow Knight</a></h3>
-              <p class="precio"><s>14,99 €</s> <strong>7,49 €</strong></p>
-              <button class="boton boton-comprar" type="button">Añadir al carrito</button>
-            </div>
-          </article>
+              <div
+                class="portada"
+                role="img"
+                aria-label="Ford Ranger"
+                style="--img: url('img/ford-ranger.jpg')"
+              >
+                <span class="etiqueta">Pick-up</span>
+              </div>
+              <div class="info">
+                <p class="marca">Ford</p>
+                <h3 class="titulo"><a href="ficha.html#ford-ranger">Ranger</a></h3>
+                <ul class="specs">
+                  <li>Diésel</li>
+                  <li>170 CV</li>
+                  <li>Caja de carga</li>
+                </ul>
+                <p class="precio"><small>Desde</small> <strong>38.000 €</strong></p>
+                <label class="comparar"
+                  ><input type="checkbox" name="comparar" value="ford-ranger" /> Comparar</label
+                >
+              </div>
+            </article>
+            <article
+              class="tarjeta"
+              data-slug="mercedes-clase-c"
+              data-tipo="berlina"
+              data-combustible="gasolina"
+              data-precio="52000"
+            >
+              <div
+                class="portada"
+                role="img"
+                aria-label="Mercedes-Benz Clase C"
+                style="--img: url('img/mercedes-clase-c.jpg')"
+              >
+                <span class="etiqueta">Berlina</span>
+              </div>
+              <div class="info">
+                <p class="marca">Mercedes-Benz</p>
+                <h3 class="titulo"><a href="ficha.html#mercedes-clase-c">Clase C</a></h3>
+                <ul class="specs">
+                  <li>Gasolina</li>
+                  <li>204 CV</li>
+                  <li>455 L</li>
+                </ul>
+                <p class="precio"><small>Desde</small> <strong>52.000 €</strong></p>
+                <label class="comparar"
+                  ><input type="checkbox" name="comparar" value="mercedes-clase-c" />
+                  Comparar</label
+                >
+              </div>
+            </article>
+          </div>
+          <p><a class="boton" href="comparador.html">Ir al comparador</a></p>
         </div>
       </div>
     </main>
-
     <footer>
       <div class="contenedor pie">
         <div>
-          <h4>PixelPlay</h4>
-          <p>Proyecto de aula</p>
+          <h4>AutoCompara</h4>
+          <p>Proyecto de aula. Datos orientativos.</p>
         </div>
         <div>
-          <h4>Tienda</h4>
+          <h4>Explora</h4>
           <ul>
             <li><a href="catalogo.html">Catálogo</a></li>
-            <li><a href="carrito.html">Carrito</a></li>
+            <li><a href="comparador.html">Comparador</a></li>
             <li><a href="login.html">Mi cuenta</a></li>
           </ul>
         </div>
         <form class="newsletter" action="#">
-          <h4>Recibe ofertas</h4>
+          <h4>Novedades</h4>
           <div class="buscador">
             <input
               type="email"

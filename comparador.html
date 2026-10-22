@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comparador | AutoCompara</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="cabecera">
+      <div class="contenedor fila">
+        <a class="logo" href="index.html">🚗 AutoCompara</a>
+        <form class="buscador" action="catalogo.html" role="search">
+          <input
+            type="search"
+            name="q"
+            placeholder="Buscar marca o modelo"
+            aria-label="Buscar marca o modelo"
+          />
+          <button type="submit">Buscar</button>
+        </form>
+        <nav>
+          <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="comparador.html" aria-current="page">Comparador</a></li>
+            <li><a href="login.html">Entrar</a></li>
+          </ul>
+        </nav>
+        <a id="comparar" href="comparador.html">⚖️ Comparar: <span id="contador">3</span></a>
+      </div>
+    </header>
+    <main class="contenedor">
+      <h1>Comparador</h1>
+      <p class="resultados">
+        Ejemplo con 3 coches. Verde = mejor valor de la fila. Luego JavaScript rellenará la tabla
+        con los coches que marques.
+      </p>
+      <div class="tabla-scroll">
+        <table class="comparativa">
+          <thead>
+            <tr>
+              <th></th>
+              <th scope="col">
+                <div
+                  class="mini"
+                  role="img"
+                  aria-label="Volkswagen Golf"
+                  style="--img: url('img/volkswagen-golf.jpg')"
+                ></div>
+                Volkswagen Golf<br /><button class="quitar" type="button">Quitar</button>
+              </th>
+              <th scope="col">
+                <div
+                  class="mini"
+                  role="img"
+                  aria-label="Toyota Corolla"
+                  style="--img: url('img/toyota-corolla.jpg')"
+                ></div>
+                Toyota Corolla<br /><button class="quitar" type="button">Quitar</button>
+              </th>
+              <th scope="col">
+                <div
+                  class="mini"
+                  role="img"
+                  aria-label="Volkswagen ID.3"
+                  style="--img: url('img/volkswagen-id3.jpg')"
+                ></div>
+                Volkswagen ID.3<br /><button class="quitar" type="button">Quitar</button>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Tipo</th>
+              <td>Compacto</td>
+              <td>Compacto</td>
+              <td>Compacto</td>
+            </tr>
+            <tr>
+              <th scope="row">Combustible</th>
+              <td>Gasolina</td>
+              <td>Híbrido</td>
+              <td>Eléctrico</td>
+            </tr>
+            <tr>
+              <th scope="row">Potencia</th>
+              <td>150 CV</td>
+              <td>140 CV</td>
+              <td class="mejor">204 CV</td>
+            </tr>
+            <tr>
+              <th scope="row">Consumo / autonomía</th>
+              <td>≈ 5,5 l/100 km</td>
+              <td>≈ 4,5 l/100 km</td>
+              <td>≈ 430 km de autonomía</td>
+            </tr>
+            <tr>
+              <th scope="row">Maletero</th>
+              <td>380 L</td>
+              <td>361 L</td>
+              <td>385 L</td>
+            </tr>
+            <tr>
+              <th scope="row">Plazas</th>
+              <td>5</td>
+              <td>5</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <th scope="row">Precio desde</th>
+              <td>28.000 €</td>
+              <td class="mejor">27.500 €</td>
+              <td>36.000 €</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><a class="boton" href="catalogo.html">Añadir otro coche</a></p>
+    </main>
+    <footer>
+      <div class="contenedor pie">
+        <div>
+          <h4>AutoCompara</h4>
+          <p>Proyecto de aula. Datos orientativos.</p>
+        </div>
+        <div>
+          <h4>Explora</h4>
+          <ul>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="comparador.html">Comparador</a></li>
+            <li><a href="login.html">Mi cuenta</a></li>
+          </ul>
+        </div>
+        <form class="newsletter" action="#">
+          <h4>Novedades</h4>
+          <div class="buscador">
+            <input
+              type="email"
+              name="email"
+              placeholder="Tu correo"
+              aria-label="Tu correo"
+              required
+            /><button type="submit">Suscribirme</button>
+          </div>
+        </form>
+      </div>
+    </footer>
+  </body>
+</html>
